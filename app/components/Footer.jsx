@@ -5,7 +5,7 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-green-700 px-8 py-4 text-white">
+    <footer className="bg-green-700 px-8 py-4 text-white border-t-2 border-yellow-300">
       <div className="grid md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-12 mb-6">
         <div>
           <div className="flex items-center gap-4 mb-1">
@@ -23,7 +23,7 @@ const Footer = () => {
             <Link
               href="mailto:info@stmarcinahosital.com"
               className="flex flex-nowrap items-center gap-2">
-              <Mail className="text-yellow-200" />
+              <Mail className="text-yellow-200 aria-hidden" />
               info@stmarcinahosital.com
             </Link>
           </div>
@@ -32,7 +32,7 @@ const Footer = () => {
             <Link
               href="/contact#map"
               className="flex flex-nowrap gap-2">
-              <MapPin className="text-yellow-200" />
+              <MapPin className="text-yellow-200 aria-hidden" />
               11, Temidire Street,MKO Abiola Way, Ibadan
             </Link>
           </div>
@@ -100,12 +100,11 @@ const Footer = () => {
           <Link
             href="tel:+2348167437365"
             className="flex flex-nowrap items-center gap-2">
-            <Phone size={18} className="text-yellow-200" /> +234-8167-437-365
+            <Phone size={18} className="text-yellow-200 aria-hidden" /> +234-8167-437-365
           </Link>
         </div>
 
       </div>
-
       <div className="border-t border-yellow-300 pt-8 mt-12 text-sm text-black">
         <p className="text-center">
           <Link className="pr-3 hover:text-yellow-300" href="#">Terms & Conditions </Link>
